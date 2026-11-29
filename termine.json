@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29 08:27",
+ "stand": "2026-11-29 18:51",
  "quelle": "https://www.vereinonline.org/WJ_UlmNeuUlm/kalender.ics",
  "termine": [
   {
@@ -24,11 +24,88 @@
    "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=128316"
   },
   {
+   "titel": "Stammtisch Februar",
+   "datum": "2027-02-04",
+   "zeit": "19:00",
+   "ort": "Folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130008"
+  },
+  {
+   "titel": "Stammtisch März",
+   "datum": "2027-03-04",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130009"
+  },
+  {
+   "titel": "Stammtisch April",
+   "datum": "2027-04-01",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130010"
+  },
+  {
+   "titel": "Stammtisch Mai",
+   "datum": "2027-05-06",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130011"
+  },
+  {
+   "titel": "Stammtisch Juni",
+   "datum": "2027-06-03",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130012"
+  },
+  {
+   "titel": "Stammtisch Juli",
+   "datum": "2027-07-01",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130013"
+  },
+  {
    "titel": "LAKO Wertheim",
    "datum": "2027-07-02",
    "zeit": "",
    "ort": "Wertheim 97877",
    "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=129290"
+  },
+  {
+   "titel": "Stammtisch August",
+   "datum": "2027-08-05",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130014"
+  },
+  {
+   "titel": "Stammtisch September",
+   "datum": "2027-09-02",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130015"
+  },
+  {
+   "titel": "Stammtisch Oktober",
+   "datum": "2027-10-07",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130016"
+  },
+  {
+   "titel": "Stammtisch November",
+   "datum": "2027-11-04",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130017"
+  },
+  {
+   "titel": "Stammtisch Dezember",
+   "datum": "2027-12-02",
+   "zeit": "19:00",
+   "ort": "folgt noch",
+   "url": "https://www.vereinonline.org/WJ_UlmNeuUlm/?veranstaltung=130018"
   }
  ]
 }
